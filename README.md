@@ -2,7 +2,7 @@
 
 I'm an MA student in Computer Science at **Hunter College (CUNY)**, based in New York City. I study **bias and fairness in large language models**, especially how models treat people at the intersections of race, gender, class, sexuality, and appearance.
 
-🌐 **Website:** [nisargakadam.github.io](https://nisargakadam.github.io)
+ **Website:** [nisargakadam.github.io](https://nisargakadam.github.io)
 
 ## What I'm working on
 
